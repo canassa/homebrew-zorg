@@ -2,7 +2,7 @@
 class Zorg < Formula
   desc "Zig compiler fork with a self-hosted AArch64 backend"
   homepage "https://github.com/canassa/zorg"
-  version "0.17.1-zorg.15"
+  version "0.17.1-zorg.16"
   license "MIT"
 
   livecheck do
@@ -15,18 +15,18 @@ class Zorg < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.15/zorg-aarch64-macos-0.17.1-zorg.15.tar.xz"
-      sha256 "588f8463369d7bf35899766cb6604a846448c7416c8c11df802ee44a42d26494"
+      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.16/zorg-aarch64-macos-0.17.1-zorg.16.tar.xz"
+      sha256 "d52828daf1c5c58f101f8ac4ff626ba6c6308684115815ec245ddb9141683293"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.15/zorg-aarch64-linux-0.17.1-zorg.15.tar.xz"
-      sha256 "2c6e7cb4170fbaa0e88eddc12eebedd7eb3232ef91bf0df54dad6e39f92c9f16"
+      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.16/zorg-aarch64-linux-0.17.1-zorg.16.tar.xz"
+      sha256 "d897f581413cb85da14057659d455cf3b7c0785f23a46bc3c745bff2eb75d574"
     end
     on_intel do
-      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.15/zorg-x86_64-linux-0.17.1-zorg.15.tar.xz"
-      sha256 "606a0bc3af2a7a9d9db4a0c4115a1a0fa79c4f74854d9647e58972fdcc3def53"
+      url "https://github.com/canassa/zorg/releases/download/v0.17.1-zorg.16/zorg-x86_64-linux-0.17.1-zorg.16.tar.xz"
+      sha256 "a5a68422130bd514e1b4223773f3c0095158ea6ce9e53c5c3424cad68c05aedd"
     end
   end
 
